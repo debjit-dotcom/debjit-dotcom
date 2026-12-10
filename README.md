@@ -10,7 +10,7 @@
 ## 🛠 Skills
 - HTML
 - JavaScript
-- Git & GitHub
+- CSS
 
 ---
 
