@@ -16,4 +16,4 @@
 
 ## 📚 Currently Learning
 - React.js
-- Next.js
+- Node.js
